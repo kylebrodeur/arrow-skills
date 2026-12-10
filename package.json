@@ -1,0 +1,30 @@
+{
+  "name": "arrow-skills",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "The Arrow.js (@arrow-js/core 1.0.6) conventions: the rulebook, the API reference, the runtime field notes, and the skills that teach them.",
+  "license": "MIT",
+  "keywords": [
+    "arrow-js",
+    "arrowjs",
+    "skills",
+    "conventions",
+    "agent-skills"
+  ],
+  "exports": {
+    "./skills": "./skills/"
+  },
+  "files": [
+    "skills/",
+    "docs/",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "node scripts/check-skills.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.15.0"
+}
