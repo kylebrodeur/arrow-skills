@@ -16,6 +16,7 @@
     "./skills": "./skills/"
   },
   "files": [
+    "LICENSE",
     "skills/",
     "docs/",
     "README.md"
