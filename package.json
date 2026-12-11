@@ -21,7 +21,12 @@
     "README.md"
   ],
   "scripts": {
-    "check": "node scripts/check-skills.mjs"
+    "check": "node scripts/check-skills.mjs && pnpm check:guard",
+    "check:guard": "node node_modules/arrow-guard/guard/cli.mjs scripts"
+  },
+  "devDependencies": {
+    "arrow-guard": "github:kylebrodeur/arrow-guard#v1.0.2",
+    "typescript": "5.9.3"
   },
   "engines": {
     "node": ">=24"
