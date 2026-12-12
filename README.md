@@ -19,7 +19,9 @@ decisions, the contracts, and the patterns that only show up in a browser.
 | `arrow-component-contract` | The mount, update and dispose contract, the host slot pattern, and when a component takes reactive state. |
 | `arrow-composed-view` | The static shell and host slots, the one-shape-per-slot rule, the disposer collection, and the static-versus-reactive decision. |
 | `arrow-css` | Prefix isolation, scoping that beats a host's specificity, the CSS checks, and the class-attribute versus classList conflict. |
-| `arrow-stories` | The story definition shape, what a variant means, fixture-backed props, and the viewer contract. |
+| `arrow-stories` | The story definition shape imported from the contract, what a variant means, fixture-backed props, the module form and handle rules, and the viewer contract. |
+| `arrow-router` | Route resolution ownership, explicit not-found reasons, stale-transition guards, link interception, and lifecycle semantics. |
+| `arrow-sandbox` | The build to port workflow chain, story discovery, lab routes, shell/canvas lifecycle, confined preview, and consumer ownership. |
 
 | Path | What it is |
 |---|---|

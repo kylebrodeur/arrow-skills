@@ -25,6 +25,10 @@ export interface ComponentHandle<T> {
 owns. Both are safe to call more than once, and `update` after `dispose` is
 a no-op rather than an error.
 
+A story variant's handle is this contract with the story context:
+`ComponentHandle<StoryContext>`, aliased `StoryHandle` in the story
+contract. One handle type, whatever the component is called.
+
 A component that never changes returns the disposer alone:
 
 ```ts
