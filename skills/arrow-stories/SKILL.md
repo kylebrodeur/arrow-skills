@@ -149,17 +149,17 @@ fixed pane and a component to the centred canvas.
 
 ## Discovery and the viewer
 
-Story discovery is owned by the lab package (`discoverStories`, from
-`"arrow-sandbox"`): it isolates an invalid module (reported, never
+Story discovery is owned by StoryViewer (`discoverStories`, from
+`"arrow-storyviewer"`): it isolates an invalid module (reported, never
 rendered), orders stories deterministically, and refuses duplicate ids
 across a story and its child slugs. A story file is enough to appear.
 
 The viewer shows the variant list, the notes, and the source path, and it
 renders each variant in its own frame.
 
-**Diagnostic isolation.** The lab shell CATCHES a render error and draws
+**Diagnostic isolation.** The StoryViewer shell CATCHES a render error and draws
 an inline diagnostic in the canvas: one broken story does not take the
-whole lab down. A per-variant CHECK fails HARD at load: a story shape
+whole viewer down. A per-variant CHECK fails HARD at load: a story shape
 that does not validate is isolated, reported, and never rendered. This is
 a deliberate split, and it replaced the older rule that a throwing
 variant took the viewer down with it. Looking at one broken story must

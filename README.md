@@ -21,7 +21,7 @@ decisions, the contracts, and the patterns that only show up in a browser.
 | `arrow-css` | Prefix isolation, scoping that beats a host's specificity, the CSS checks, and the class-attribute versus classList conflict. |
 | `arrow-stories` | The story definition shape imported from the contract, what a variant means, fixture-backed props, the module form and handle rules, and the viewer contract. |
 | `arrow-router` | Route resolution ownership, explicit not-found reasons, stale-transition guards, link interception, and lifecycle semantics. |
-| `arrow-sandbox` | The build to port workflow chain, story discovery, lab routes, shell/canvas lifecycle, confined preview, and consumer ownership. |
+| `arrow-storyviewer` | Story discovery, canonical routes, responsive canvas, consumer chrome slots, lifecycle, and the boundary from actual Arrow sandboxing. |
 
 | Path | What it is |
 |---|---|
